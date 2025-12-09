@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 15 - DOM</title>
+    <style>
+        .resaltado { color: blue; font-weight: bold; }
+        #contenedor { border: 1px solid gray; padding: 10px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <main id="principal">
+        <h1>Introducción al DOM</h1>
+        
+        <h2>Primer Título H2</h2>
+        
+        <p>Este es el primer párrafo que se manipulará (E4, E10, E12).</p>
+        <p>Este es otro párrafo.</p>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-tvx2BFjpYmfiIBLV25XIfVZy4KhCYFLB7w&s" alt="Imagen original">
+
+        <ul id="miLista">
+            <li class="oculto">Item 1 (Lista Principal)</li>
+            <li>Item 2 (Lista Principal)</li>
+            <li>Item 3 (Lista Principal)</li>
+        </ul>
+
+        <div class="box">Div 1 (E8)</div>
+        <div class="box">Div 2 (E8)</div>
+        
+        <div id="contenido">
+            <p>Contenido a borrar.</p>
+            <span>Texto dentro.</span>
+        </div>
+
+        <article>
+            <h3>Artículo Original</h3>
+            <p>Contenido del artículo que será clonado.</p>
+        </article>
+
+        <div id="p-container">
+            <h4>Contenedor de Párrafos (E17)</h4>
+            <p>Zebra</p>
+            <p>Apple</p>
+            <p>Cat</p>
+        </div>
+
+        <section>
+            <h3>Sección para E11/E18</h3>
+            </section>
+
+        <div id="contenedorP">
+            </div>
+
+        <section id="mixed-section">
+            <h2>Título Original de Sección (E22)</h2>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
